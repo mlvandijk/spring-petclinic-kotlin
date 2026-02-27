@@ -35,6 +35,7 @@ class PetValidator : Validator {
     override fun validate(obj: Any, errors: Errors) {
         val pet = obj as Pet
         val name = pet.name
+
         // name validation
         if (!StringUtils.hasLength(name)) {
             errors.rejectValue("name", REQUIRED, REQUIRED)
